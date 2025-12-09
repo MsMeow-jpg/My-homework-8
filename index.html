@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Float & Margin Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>1. One block on the left, the other on the right</h2>
+<div class="container">
+  <div class="box left">Left</div>
+  <div class="box right">Right</div>
+</div>
+
+<h2>2. One block left, several right</h2>
+<div class="container">
+  <div class="box left">Left</div>
+  <div class="box right small">R1</div>
+  <div class="box right small">R2</div>
+  <div class="box right small">R3</div>
+</div>
+
+<h2>3. Two blocks left, two right</h2>
+<div class="container">
+  <div class="box left small">L1</div>
+  <div class="box left small">L2</div>
+  <div class="box right small">R1</div>
+  <div class="box right small">R2</div>
+</div>
+
+<h2>4. Three blocks on the right (two of them one below the other)</h2>
+<div class="container">
+  <div class="col-right">
+    <div class="box small">R-col-1</div>
+    <div class="box small">R-col-2</div>
+  </div>
+  <div class="box right tall">R-top</div>
+</div>
+
+
+<h2>5. Three blocks in the center (two of them one below the other)</h2>
+<div class="container center-wrapper">
+  <div class="box center-single">Center Solo</div>
+  <div class="center-column">
+    <div class="box small">C-top</div>
+    <div class="box small">C-bottom</div>
+  </div>
+</div>
+</body>
+</html>
